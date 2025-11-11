@@ -1,0 +1,1 @@
+<?php // Future functions go here ?>
